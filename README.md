@@ -33,6 +33,8 @@ These require manual export/import to be synced.
 - [Neo Backup](https://f-droid.org/en/packages/com.machiav3lli.backup/) - syncs app data. Requires root.
 
 # Desktop integrations
+- [ConflictTwins](https://github.com/libi-dev/conflicttwins) - Groups Syncthing conflict copies by
+  expected path and flags missing originals offline in a browser or Node.js CLI.
 - [KeePassDX](https://github.com/Kunzisoft/KeePassDX) - `.kdbx` password manager. Enable by
 selecting a synced database from "Open existing database". Read-only mode can be enabled to
 avoid sync conflicts from Settings > App settings > Write-protected.
